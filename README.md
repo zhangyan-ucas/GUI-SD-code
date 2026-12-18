@@ -20,6 +20,9 @@
 - Our dataset [GUI-SD-data](https://huggingface.co/datasets/yankie123/GUI-SD-data) has surpassed **19k total downloads** on Hugging Face! Thank you for your support.
 - 🎉 **GUI-SD** has been accepted to **NeurIPS 2026**!
 
+***2026/12/17***
+- 🎉 **GUI-SD-v2** [Learn How to Act from Your Own Interactions: On-Policy Self-Distillation for GUI Agents](https://arxiv.org/abs/2609.27307) has been accepted to **ICLR 2027**!
+
 # Installation
 
 1. Install ms-swift framework following the installation. We recommend installing ms-swift==4.0.0-dev, so that you can directly start our training script.
